@@ -1,14 +1,14 @@
 Package: vouch
-Version: 2026.12.2
+Version: 2026.12.3
 Architecture: arm64
 Maintainer: Vouch <hello@vouch.sh>
 Installed-Size: 9777
 Depends: libudev1
-Filename: pool/main/vouch_2026.12.2_arm64.deb
-Size: 5555798
-MD5sum: 61c884696db405a330e458b3cbad25fd
-SHA1: 23b5ad6155da1d10e3630eccab6b892c7238f708
-SHA256: d46f3c55bda2e5d543ffc7a04d3753ce34237caadbb4900602807707c25858b3
+Filename: pool/main/vouch_2026.12.3_arm64.deb
+Size: 5567238
+MD5sum: 8f1acec37b68ee548c5efc560f6ccef3
+SHA1: f5e626bc996ed735e67cfd96dca647148621be0c
+SHA256: 537d3e7f8b48bbd5befa2bffdeb0cdeadef652e762226f12da2dd9fb78c817fb
 Priority: optional
 Homepage: https://github.com/vouch-sh/vouch
 Description: Hardware-backed identity for developers
